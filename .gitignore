@@ -1,0 +1,27 @@
+# Секреты
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Виртуальное окружение
+.venv/
+venv/
+
+# Результаты и история/кэш
+output/
+data/
+*.xlsx
+*.json.corrupted
+*.tmp
+~$*.xlsx
+
+# IDE / ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
